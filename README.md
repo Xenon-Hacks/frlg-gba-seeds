@@ -92,6 +92,8 @@ The times are calculated, not measured with a stopwatch. Calibrate your timer as
 
 **DS and DS Lite, cartridge in Slot 2:** a DS runs these games a little slower, about 16.76 ms per frame. The DS column uses 16,756,991 / 280,896 frames per second, which is the exact form of the rounded 59.6555 in the "NDS - Slot 2" setting of [EonTimer](https://github.com/DasAmpharos/EonTimer). It leaves out the time the DS itself needs before the game starts, so take care of that with your timer's calibration. These times are calculated and were not tested on a DS, and neither were the seeds. The Wait column is for the GBA; on a DS the longest waits are about 2 to 3 seconds longer.
 
+**New 3DS with open_agb_firm:** these games ran at 59.656 frames per second on one New 3DS, measured against its own clock over 15 minutes in each game. That matches the DS rate above, so the times in the DS column also fit there, again leaving out the time before the game starts.
+
 ## 51 FireRed frames that differ from the published list
 
 On 51 frames of the first title screen, FireRed gives a different value here than in the published FireRed list. The 3DS gave the value listed here in 51 of 51. This was not checked on an original Game Boy Advance, and the reason for the difference is not known. The frames are in `firered-51-frames.csv`.
