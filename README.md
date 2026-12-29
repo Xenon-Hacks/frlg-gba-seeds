@@ -37,6 +37,7 @@ These lists are for a save with **both save slots filled**, which means the game
 | Seed index | the row number, from 0 |
 | Frame | the frame on which the button goes down |
 | Time (ms, GBA) | the same moment in milliseconds after power-on, calculated from the frame |
+| Time (ms, DS Slot 2, calculated, not tested on a DS) | the same frame in milliseconds for the cartridge in Slot 2 of a DS or DS Lite, calculated from the frame |
 | the other 14 columns | the seed for each Sound / Button Mode / button |
 
 Two more files per game list one way for each of the 65,536 seeds. They answer different questions, and both show the wait from power-on to the press:
@@ -83,11 +84,13 @@ Short wait:
 
 Frame 1 is the first frame after power-on. One frame is 280,896 / 16,777,216 of a second, about 16.74 ms. The first press that counts on title screen 1 is frame 2009, and the last is 4446. The title screen comes back every 4,323 frames in LeafGreen and every 4,325 in FireRed.
 
-The lists stop at title screen 35 in LeafGreen and 21 in FireRed because the seeds repeat after that: the next title screen gives the seeds of the first one again, each with the same fixed number added. This was compared for the next two title screens in all settings.
+The lists stop at title screen 35 in LeafGreen and 21 in FireRed because the seeds repeat after that: the next title screen gives the seeds of the first one again, each with the same fixed number added. This was compared on a sample of 52 frames on each of the next two title screens, in all settings.
 
 [Ten Lines](https://github.com/lincoln-lm/ten-lines) counts differently: its first row is frame 2031 where this list says 2009. Add 22 to a frame here to get its number.
 
 The times are calculated, not measured with a stopwatch. Calibrate your timer as usual.
+
+**DS and DS Lite, cartridge in Slot 2:** a DS runs these games a little slower, about 16.76 ms per frame. The DS column uses 16,756,991 / 280,896 frames per second, which is the exact form of the rounded 59.6555 in the "NDS - Slot 2" setting of [EonTimer](https://github.com/DasAmpharos/EonTimer). It leaves out the time the DS itself needs before the game starts, so take care of that with your timer's calibration. These times are calculated and were not tested on a DS, and neither were the seeds. The Wait column is for the GBA; on a DS the longest waits are about 2 to 3 seconds longer.
 
 ## 51 FireRed frames that differ from the published list
 
