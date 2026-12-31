@@ -94,9 +94,9 @@ The times are calculated, not measured with a stopwatch. Calibrate your timer as
 
 **New 3DS with open_agb_firm:** these games ran at 59.656 frames per second on one New 3DS, measured against its own clock over 15 minutes in each game. That matches the DS rate above, so the times in the DS column also fit there, again leaving out the time before the game starts.
 
-## 51 FireRed frames that differ from the published list
+## 51 FireRed seeds that differ from the published list
 
-On 51 frames of the first title screen, FireRed gives a different value here than in the published FireRed list. The 3DS gave the value listed here in 51 of 51. This was not checked on an original Game Boy Advance, and the reason for the difference is not known. The frames are in `firered-51-frames.csv`.
+For 51 entries on 50 frames of the first title screen, FireRed gives a different seed here than in the published FireRed list. Frame 2302 is listed twice, for A and for L. The 3DS gave the value listed here in 51 of 51. This was not checked on an original Game Boy Advance, and the reason for the difference is not known. The 51 entries are in `firered-51-frames.csv`.
 
 ## Credits
 
